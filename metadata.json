@@ -1,9 +1,0 @@
-{
-  "name": "BODHA — The Proof-of-Learning Engine",
-  "description": "An AI-powered concept assessment and conversational tutoring platform that discovers what students truly understand behind their submitted homework.",
-  "requestFramePermissions": [
-    "camera",
-    "microphone"
-  ],
-  "majorCapabilities": []
-}
